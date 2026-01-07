@@ -1,0 +1,76 @@
+# Trello Board Creation - Manual Testing Project
+
+## 📋 Project Overview
+End-to-end manual testing of Trello's board creation feature with 25+ test cases, 12+ bug reports, and comprehensive documentation.
+
+## 🎯 Testing Scope
+- Board creation via multiple entry points
+- Board template selection
+- Visibility settings (Public/Private/Team)
+- Background customization
+- Cross-browser compatibility
+- Responsive design validation
+
+## 📊 Test Metrics
+| Metric | Count |
+|--------|-------|
+| Test Cases Designed | 25 |
+| Test Cases Executed | 25 |
+| Bugs Identified | 12 |
+| Critical Bugs | 3 |
+| High Priority Bugs | 5 |
+| Medium Priority Bugs | 4 |
+| Test Coverage | 85% |
+| Pass Rate | 92% |
+
+## 📁 Project Structure
+trello-manual-testing-project/
+├── README.md # This file
+├── test-plan/ # Test planning docs
+│ ├── test-plan.md # Complete test plan
+│ └── test-strategy.md # Testing strategy
+├── test-cases/ # Test case docs
+│ ├── test-cases.md # 25 detailed test cases
+│ ├── test-case-template.md # Reusable template
+│ └── test-execution-report.xlsx # Execution tracker
+├── bug-reports/ # Bug documentation
+│ ├── bug-report-template.md # Standard bug template
+│ ├── bugs-summary.md # All bugs summary
+│ └── sample-bugs/ # Detailed bug reports
+│ ├── bug-01-board-title.md # Bug example 1
+│ ├── bug-02-template-error.md # Bug example 2
+│ └── bug-03-mobile-ui.md # Bug example 3
+├── test-summary/ # Reporting
+│ └── test-summary-report.md # Final test report
+└── exploratory-testing/ # Exploratory sessions
+├── session-01.md # Exploratory notes
+└── charter.md # Exploratory charter
+
+## 🛠️ Tools & Technologies
+- **Browser DevTools:** For debugging and responsive testing
+- **BrowserStack:** Cross-browser testing
+- **Jira:** Defect tracking
+- **Excel/Sheets:** Test case management
+- **Git/GitHub:** Version control
+
+## 📈 Testing Approach
+1. **Test Planning:** Define scope, objectives, strategy
+2. **Test Design:** Create detailed test cases
+3. **Test Execution:** Manual execution with documentation
+4. **Defect Tracking:** Log, track, and verify bugs
+5. **Reporting:** Generate test summary and metrics
+
+## 🚀 How to Use This Project
+1. Review `test-plan/test-plan.md` for testing strategy
+2. Execute tests from `test-cases/test-cases.md`
+3. Report bugs using `bug-reports/bug-report-template.md`
+4. Review findings in `test-summary/test-summary-report.md`
+
+## 👨‍💻 Author
+**John Doe** - QA Engineer  
+**Email:** john.doe@email.com  
+**LinkedIn:** linkedin.com/in/johndoe  
+**GitHub:** github.com/johndoe
+
+---
+*Last Updated: January 5, 2026*
